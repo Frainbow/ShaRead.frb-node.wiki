@@ -13,4 +13,9 @@ $ sudo service apache2 reload
 ## sharead.conf
 
 ```xml
+<VirtualHost *:80>
+    ServerAdmin tlkuo.frb@gmail.com
+    ServerName sharead-api.frb.tw
+    ProxyPass / http://localhost:3000/
+</VirtualHost>
 ```
