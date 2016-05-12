@@ -8,4 +8,10 @@ $ sudo apt-get install npm
 
 $ npm install
 
+### Start Debug
+
 $ DEBUG=ShaRead.frb-node:* npm start
+
+### Start Production
+
+$ NODE_ENV=production npm start
