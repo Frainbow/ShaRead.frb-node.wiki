@@ -3,10 +3,14 @@ $ sudo a2enmod proxy
 
 $ sudo a2enmod proxy_http
 
+$ sudo a2enmod ssl
+
 $ sudo service apache2 restart
 
 # Sites
 $ sudo a2ensite sharead
+
+$ sudo a2ensite sharead-ssl
 
 $ sudo service apache2 reload
 
